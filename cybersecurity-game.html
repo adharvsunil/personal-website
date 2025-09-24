@@ -1,0 +1,339 @@
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Cybersecurity Game - Adharv Sunil</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header" class="alt style2">
+						<a href="index.html" class="logo"><strong>Adharv Sunil</strong> <span>Cybersecurity Graduate Student</span></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="index.html#about">About</a></li>
+							<li><a href="index.html#projects">Projects</a></li>
+							<li><a href="index.html#contact">Contact</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="index.html#contact" class="button primary fit">Get In Touch</a></li>
+							<li><a href="index.html#projects" class="button fit">View My Work</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+					<section id="banner" class="style2">
+						<div class="inner">
+							<span class="image">
+								<img src="images/pic11.jpg" alt="" />
+							</span>
+							<header class="major">
+								<h1>🎮 Cybersecurity Game</h1>
+							</header>
+							<div class="content">
+								<p>Interactive Learning & Fun<br />
+								Test Your Cybersecurity Knowledge!</p>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h2>Interactive Cybersecurity Tools</h2>
+									</header>
+									<p>Explore these interactive tools to learn about cybersecurity concepts while having fun! These tools demonstrate real-world security principles that I use in my research and professional work.</p>
+								</div>
+							</section>
+
+						<!-- Two -->
+							<section id="two" class="spotlights">
+								<section>
+									<a href="#" class="image">
+										<img src="images/pic08.jpg" alt="" data-position="center center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>🔐 Password Strength Checker</h3>
+												<p>Test your password security knowledge</p>
+											</header>
+											<div style="background: #2a2a2a; padding: 20px; border-radius: 10px; margin: 20px 0;">
+												<p>Enter a password to see how secure it is:</p>
+												<input type="password" id="passwordInput" placeholder="Enter a password..." style="width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #555; background: #333; color: white; border-radius: 5px;">
+												<div id="passwordResult" style="margin: 10px 0; padding: 10px; border-radius: 5px; display: none;"></div>
+												<button onclick="checkPassword()" style="background: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Check Security</button>
+											</div>
+										</div>
+									</div>
+								</section>
+								<section>
+									<a href="#" class="image">
+										<img src="images/pic09.jpg" alt="" data-position="top center" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>🎯 Cybersecurity Trivia</h3>
+												<p>Test your knowledge with quick quizzes</p>
+											</header>
+											<div style="background: #2a2a2a; padding: 20px; border-radius: 10px; margin: 20px 0;">
+												<p><strong>Question 1:</strong> What's the most common type of cyber attack?</p>
+												<button onclick="showTriviaAnswer()" style="background: #2196F3; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin: 5px;">Show Answer</button>
+												<div id="triviaAnswer" style="margin: 10px 0; padding: 10px; border-radius: 5px; display: none; background: #1a1a1a;"></div>
+												
+												<p style="margin-top: 20px;"><strong>Question 2:</strong> What does MFA stand for?</p>
+												<button onclick="showMFAAnswer()" style="background: #2196F3; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin: 5px;">Show Answer</button>
+												<div id="mfaAnswer" style="margin: 10px 0; padding: 10px; border-radius: 5px; display: none; background: #1a1a1a;"></div>
+											</div>
+										</div>
+									</div>
+								</section>
+								<section>
+									<a href="#" class="image">
+										<img src="images/pic10.jpg" alt="" data-position="25% 25%" />
+									</a>
+									<div class="content">
+										<div class="inner">
+											<header class="major">
+												<h3>💡 Cybersecurity Fun Facts</h3>
+												<p>Learn interesting facts about cybersecurity</p>
+											</header>
+											<div style="background: #2a2a2a; padding: 20px; border-radius: 10px; margin: 20px 0;">
+												<p id="funFact">Loading cybersecurity fun fact...</p>
+												<button onclick="loadNewFact()" style="background: #FF9800; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">New Fact</button>
+											</div>
+										</div>
+									</div>
+								</section>
+							</section>
+
+						<!-- Three -->
+							<section id="three">
+								<div class="inner">
+									<header class="major">
+										<h2>Why These Tools Matter</h2>
+									</header>
+									<p>These interactive tools demonstrate real cybersecurity concepts that I work with daily in my SoC Analyst role and research. Password security is fundamental to protecting systems, phishing awareness is crucial for email security (which connects to my research), and understanding these concepts helps build a security-conscious mindset. These tools make learning about cybersecurity engaging and practical!</p>
+									<ul class="actions">
+										<li><a href="index.html#contact" class="button next">Let's Discuss Cybersecurity</a></li>
+									</ul>
+								</div>
+							</section>
+
+					</div>
+
+				<!-- Contact -->
+					<section id="contact">
+						<div class="inner">
+							<section class="split">
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-paper-plane"></span>
+										<h3>Email</h3>
+										<a href="mailto:adharvsunil007@gmail.com">adharvsunil007@gmail.com</a>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-mobile-alt"></span>
+										<h3>Phone</h3>
+										<span>+1 (936) 234-9624</span>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-map-marker-alt"></span>
+										<h3>Location</h3>
+										<span>Nacogdoches, TX<br />
+										United States</span>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-comments"></span>
+										<h3>Discord</h3>
+										<span>meowware_exe</span>
+									</div>
+								</section>
+							</section>
+						</div>
+					</section>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">
+									<li><a href="https://linkedin.com/in/adharv-sunil-9b3422212" class="icon solid alt fa-user-tie"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/adharvsunil" class="icon solid alt fa-code"><span class="label">GitHub</span></a></li>
+									<li><a href="https://discord.com/users/meowware_exe" class="icon solid alt fa-comments"><span class="label">Discord</span></a></li>
+									<li><a href="mailto:adharvsunil007@gmail.com" class="icon solid alt fa-paper-plane"><span class="label">Email</span></a></li>
+							</ul>
+							<ul class="copyright">
+									<li>&copy; 2024 Adharv Sunil</li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+		<!-- Interactive Game Scripts -->
+		<script>
+			// Password strength checker
+			function checkPassword() {
+				const password = document.getElementById('passwordInput').value;
+				const resultDiv = document.getElementById('passwordResult');
+				
+				if (!password) {
+					resultDiv.innerHTML = '<p style="color: #ff6b6b;">Please enter a password!</p>';
+					resultDiv.style.display = 'block';
+					return;
+				}
+				
+				let score = 0;
+				let feedback = [];
+				
+				// Length check
+				if (password.length >= 8) {
+					score += 2;
+					feedback.push('✅ Good length (8+ characters)');
+				} else {
+					feedback.push('❌ Too short (need 8+ characters)');
+				}
+				
+				// Uppercase check
+				if (/[A-Z]/.test(password)) {
+					score += 1;
+					feedback.push('✅ Contains uppercase letters');
+				} else {
+					feedback.push('❌ Missing uppercase letters');
+				}
+				
+				// Lowercase check
+				if (/[a-z]/.test(password)) {
+					score += 1;
+					feedback.push('✅ Contains lowercase letters');
+				} else {
+					feedback.push('❌ Missing lowercase letters');
+				}
+				
+				// Numbers check
+				if (/\d/.test(password)) {
+					score += 1;
+					feedback.push('✅ Contains numbers');
+				} else {
+					feedback.push('❌ Missing numbers');
+				}
+				
+				// Special characters check
+				if (/[!@#$%^&*(),.?":{}|<>]/.test(password)) {
+					score += 1;
+					feedback.push('✅ Contains special characters');
+				} else {
+					feedback.push('❌ Missing special characters');
+				}
+				
+				// Common password check
+				const commonPasswords = ['password', '123456', 'admin', 'qwerty', 'letmein'];
+				if (commonPasswords.includes(password.toLowerCase())) {
+					score = 0;
+					feedback.push('❌ This is a common password - avoid!');
+				}
+				
+				let strength = '';
+				let color = '';
+				if (score <= 2) {
+					strength = 'WEAK';
+					color = '#ff6b6b';
+				} else if (score <= 4) {
+					strength = 'MEDIUM';
+					color = '#ffa726';
+				} else {
+					strength = 'STRONG';
+					color = '#4caf50';
+				}
+				
+				resultDiv.innerHTML = `
+					<h4 style="color: ${color}; margin: 0 0 10px 0;">Password Strength: ${strength}</h4>
+					<div style="font-size: 14px;">${feedback.join('<br>')}</div>
+				`;
+				resultDiv.style.display = 'block';
+			}
+			
+			// Trivia answers
+			function showTriviaAnswer() {
+				const answerDiv = document.getElementById('triviaAnswer');
+				answerDiv.innerHTML = `
+					<p style="color: #4caf50; margin: 0;"><strong>Answer:</strong> Phishing attacks! 🎣</p>
+					<p style="color: #bbb; font-size: 14px; margin: 5px 0 0 0;">Phishing accounts for about 90% of all cyber attacks, often targeting email systems just like my research project!</p>
+				`;
+				answerDiv.style.display = 'block';
+			}
+			
+			function showMFAAnswer() {
+				const answerDiv = document.getElementById('mfaAnswer');
+				answerDiv.innerHTML = `
+					<p style="color: #4caf50; margin: 0;"><strong>Answer:</strong> Multi-Factor Authentication! 🔐</p>
+					<p style="color: #bbb; font-size: 14px; margin: 5px 0 0 0;">MFA adds an extra layer of security by requiring multiple forms of verification - something I work with daily in my SoC role!</p>
+				`;
+				answerDiv.style.display = 'block';
+			}
+			
+			// Fun facts
+			const funFacts = [
+				"🔒 The first computer virus was created in 1971 and was called 'Creeper' - it displayed 'I'm the creeper, catch me if you can!'",
+				"🛡️ The term 'firewall' comes from the physical firewalls used in buildings to prevent fire from spreading between rooms.",
+				"🎯 95% of cybersecurity breaches are due to human error - that's why my phishing detection research is so important!",
+				"🔐 The average person has 100+ online accounts but only uses 5-10 different passwords - a security nightmare!",
+				"🚨 A cyber attack happens every 39 seconds on average - that's why SoC analysts like me are so crucial!",
+				"💻 The first ransomware attack happened in 1989 and demanded $189 to be sent to a PO box in Panama!",
+				"🎮 The first computer bug was literally a bug - a moth found trapped in a Harvard Mark II computer in 1947!",
+				"🔍 My Sumo Logic work is part of a $1.1 billion market for security information and event management (SIEM) tools!"
+			];
+			
+			let currentFactIndex = 0;
+			
+			function loadNewFact() {
+				currentFactIndex = (currentFactIndex + 1) % funFacts.length;
+				document.getElementById('funFact').innerHTML = funFacts[currentFactIndex];
+			}
+			
+			// Load initial fact
+			document.addEventListener('DOMContentLoaded', function() {
+				loadNewFact();
+			});
+		</script>
+
+	</body>
+</html>
